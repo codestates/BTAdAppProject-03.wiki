@@ -14,3 +14,19 @@
 - [solana playground](https://beta.solpg.io/)
 
 ## 5. FT/NFT token standard
+
+## 6. RPC endpoints
+<html>
+<body>
+<!--StartFragment-->
+
+Cluster Environment | RPC Connection URL
+-- | --
+Mainnet-beta | https://api.mainnet-beta.solana.com
+Testnet | https://api.testnet.solana.com
+Devnet | https://api.devnet.solana.com
+Localhost | Default port: 8899 (e.g. http://localhost:8899, http://192.168.1.88:8899)
+
+<!--EndFragment-->
+</body>
+</html>
