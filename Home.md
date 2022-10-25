@@ -2,7 +2,7 @@
 
 
 ## 2. faucet
-
+- [solfaucet](https://solfaucet.com/)
 
 ## 3. wallet(팬텀)
 
