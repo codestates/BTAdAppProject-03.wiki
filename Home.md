@@ -1,32 +1,11 @@
-## 0. Rust docs
-- [한글 공식 문서](https://rinthel.github.io/rust-lang-book-ko/)
+## 0. Diem docs
+- [docs](https://developers.diem.com/docs/welcome-to-diem/)
 
-## 1. Solana docs
-- [docs](https://docs.solana.com/)
+## 1. Aptos dev docs
+- [docs](https://aptos.dev/)
 
-## 2. faucet
-- [solfaucet](https://solfaucet.com/)
+## 2. Move Guides
+- [Move Guides](https://aptos.dev/guides/move-guides/aptos-move-guides)
 
-## 3. wallet(팬텀)
-- [팬텀 지갑 크롬 익스텐션](https://chrome.google.com/webstore/detail/phantom/bfnaelmomeimhlpmgjnjophhpkkoljpa?hl=ko)
-
-## 4. IDE
-- [solana playground](https://beta.solpg.io/)
-
-## 5. FT/NFT token standard
-
-## 6. RPC endpoints
-<html>
-<body>
-<!--StartFragment-->
-
-Cluster Environment | RPC Connection URL
--- | --
-Mainnet-beta | https://api.mainnet-beta.solana.com
-Testnet | https://api.testnet.solana.com
-Devnet | https://api.devnet.solana.com
-Localhost | Default port: 8899 (e.g. http://localhost:8899, http://192.168.1.88:8899)
-
-<!--EndFragment-->
-</body>
-</html>
+## 3. IDE
+- [VS Code](https://code.visualstudio.com/) with [Move-analyzer extension](https://marketplace.visualstudio.com/items?itemName=move.move-analyzer)
