@@ -9,3 +9,6 @@
 
 ## 3. IDE
 - [VS Code](https://code.visualstudio.com/) with [Move-analyzer extension](https://marketplace.visualstudio.com/items?itemName=move.move-analyzer)
+
+## 4. Wallet
+- [Petra Aptos Wallet](https://chrome.google.com/webstore/detail/petra-aptos-wallet/ejjladinnckdgjemekebdpeokbikhfci)
